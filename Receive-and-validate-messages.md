@@ -1,11 +1,11 @@
 Get photo
-```
+```PHP
 $photo = bot::message()->photo();
 ```
 <br>
 
 sample
-```
+```PHP
 if( ! bot::message()->photo()){
   bot::this()->message('Not Valid : send photo')->send();
 }
