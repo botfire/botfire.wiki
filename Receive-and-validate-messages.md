@@ -20,32 +20,30 @@ else{
 
 Get Audio
 ```PHP
-$audio = bot::messaeg()->audio($file_id);
+$audio = bot::messaeg()->audio();
 ```
-
 
 Get Voice
 ```PHP
-$voice = bot::messaeg()->voice($file_id);
+$voice = bot::messaeg()->voice();
 ```
 
 Get Video Note
 ```PHP
-$videoNote = bot::messaeg()->videoNote($file_id);
+$videoNote = bot::messaeg()->videoNote();
 ```
-
 
 Get Video
 ```PHP
-$video = bot::messaeg()->video($file_id);
+$video = bot::messaeg()->video();
 ```
 
 Get Animation
 ```PHP
-$anim = bot::messaeg()->animation($file_id);
+$anim = bot::messaeg()->animation();
 ```
 
 Get Document
 ```PHP
-$doc = bot::id($chat->id)->document($file_id)->send();
+$doc = bot::messaeg()->document();
 ```
