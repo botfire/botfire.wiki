@@ -47,3 +47,8 @@ Get Document
 ```PHP
 $doc = bot::messaeg()->document();
 ```
+
+Get Sticker
+```PHP
+$doc = bot::messaeg()->sticker();
+```
