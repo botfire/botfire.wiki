@@ -52,3 +52,10 @@ Get Sticker
 ```PHP
 $doc = bot::messaeg()->sticker();
 ```
+
+Get Contact
+```PHP
+$contact = bot::messaeg()->contact();
+
+// $contact->phone_number
+```
