@@ -20,42 +20,42 @@ else{
 
 Get Audio
 ```PHP
-$audio = bot::messaeg()->audio();
+$audio = bot::message()->audio();
 ```
 
 Get Voice
 ```PHP
-$voice = bot::messaeg()->voice();
+$voice = bot::message()->voice();
 ```
 
 Get Video Note
 ```PHP
-$videoNote = bot::messaeg()->videoNote();
+$videoNote = bot::message()->videoNote();
 ```
 
 Get Video
 ```PHP
-$video = bot::messaeg()->video();
+$video = bot::message()->video();
 ```
 
 Get Animation
 ```PHP
-$anim = bot::messaeg()->animation();
+$anim = bot::message()->animation();
 ```
 
 Get Document
 ```PHP
-$doc = bot::messaeg()->document();
+$doc = bot::message()->document();
 ```
 
 Get Sticker
 ```PHP
-$doc = bot::messaeg()->sticker();
+$doc = bot::message()->sticker();
 ```
 
 Get Contact
 ```PHP
-$contact = bot::messaeg()->contact();
+$contact = bot::message()->contact();
 
 // $contact->phone_number
 ```
