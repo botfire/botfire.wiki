@@ -5,6 +5,7 @@ bot::this()
 ->mediaGroup()
 ->photo(file_id1)
 ->photo(file_id2)
+// ...
 ->send()
 ```
 <br>
