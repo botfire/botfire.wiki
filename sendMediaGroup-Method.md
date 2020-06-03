@@ -30,7 +30,7 @@ bot::this()
 | audio($file_id) |
 | document($file_id) |
 
-| option methods  |
+| option method  |
 | ------- |
 | caption($caption) |
 | parse_mode("HTML") |
