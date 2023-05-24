@@ -1,0 +1,111 @@
+The following are the methods that can be used to receive various types of files and text from the user's client:
+
+```php
+// for getting message text sent by user
+$text = bot::message()->text();
+
+// for getting the video sent by the user
+$video = bot::message()->video();
+```
+
+Note that if no video is sent by the user, the `$video` variable will have a value of `false`. Similarly, other methods follow the same pattern.
+
+Here are some examples of how these methods can be used in different scenarios:
+
+### Receiving a Text Message from User
+
+In order to receive a text message from the user, we can simply call the `text()` method as shown below:
+
+```php
+$text = bot::message()->text();
+
+if ($text) {
+    echo "You sent me this text: " . $text;
+} else {
+    bot::this()->message("Sorry, I did not receive any text.")->send();
+}
+```
+
+If the user sends a text message, the above code will output the text message. If the user does not send any message, the code will display a message saying that no text was received.
+
+### Receiving an Image from User
+
+In order to receive an image from the user, we can call the `photo()` method as shown below:
+
+```php
+$image = bot::message()->photo();
+
+if ($image) {
+    // Do something with the image file
+} else {
+    bot::this()->message("Sorry, I did not receive any image.")->send();
+}
+```
+
+If the user sends an image, the above code will perform some operation on the image file. If the user does not send any image, the code will display a message saying that no image was received.
+
+### Receiving an Audio File from User
+
+To receive an audio file from the user, we can call the `audio()` method as shown below:
+
+```php
+$audio = bot::message()->audio();
+
+if ($audio) {
+    // Do something with the audio file
+} else {
+    bot::this()->message("Sorry, I did not receive any audio file.")->send();
+}
+```
+
+If the user sends an audio file, the above code will perform some operation on the audio file. If the user does not send any audio file, the code will display a message saying that no audio was received.
+
+### Receiving a Video File from User
+
+To receive a video file from the user, we can call the `video()` method as shown below:
+
+```php
+$video = bot::message()->video();
+
+if ($video) {
+    // Do something with the video file
+} else {
+    bot::this()->message("Sorry, I did not receive any video file.")->send();
+}
+```
+
+If the user sends a video file, the above code will perform some operation on the video file. If the user does not send any video file, the code will display a message saying that no video was received.
+
+### Receiving a Document from User
+
+To receive a document from the user, we can call the `document()` method as shown below:
+
+```php
+$document = bot::message()->document();
+
+if ($document) {
+    // Do something with the document file
+} else {
+    bot::this()->message("Sorry, I did not receive any document.")->send();
+}
+```
+
+If the user sends a document, the above code will perform some operation on the document file. If the user does not send any document, the code will display a message saying that no document was received.
+
+### Receiving a Sticker from User
+
+To receive a sticker from the user, we can call the `sticker()` method as shown below:
+
+```php
+$sticker = bot::message()->sticker();
+
+if ($sticker) {
+    // Do something with the sticker file
+} else {
+    bot::this()->message("Sorry, I did not receive any sticker.")->send();
+}
+```
+
+If the user sends a sticker, the above code will perform some operation on the sticker file. If the user does not send any sticker, the code will display a message saying that no sticker was received.
+
+By using these methods, we can easily receive different types of files and text from the user in our Telegram bot application.
