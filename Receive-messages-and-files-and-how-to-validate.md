@@ -1,3 +1,13 @@
+ - Receive :
+   - [Text](#Receiving-a-Text-Message-from-User)
+   - [Photo](#receiving-an-image-from-user)
+   - [Video](#receiving-a-video-file-from-user)
+   - [Audio](#receiving-an-audio-file-from-user)
+   - [Document](#Receiving-a-Document-from-User)
+   - [Sticker](#Receiving-a-Sticker-from-User)
+
+
+
 The following are the methods that can be used to receive various types of files and text from the user's client:
 
 ```php
@@ -11,11 +21,8 @@ $video = bot::message()->video();
 Note that if no video is sent by the user, the `$video` variable will have a value of `false`. Similarly, other methods follow the same pattern.
 
 Here are some examples of how these methods can be used in different scenarios:
- - Receive :
-   - [Text](#Receiving-a-Text-Message-from-User)
-   - [Photo](#receiving-an-image-from-user)
-   - [Video](#receiving-a-video-file-from-user)
-   - [Audio](#receiving-an-audio-file-from-user)
+
+<br>
 
 ### Receiving a Text Message from User
 
@@ -33,6 +40,9 @@ if ($text) {
 
 If the user sends a text message, the above code will output the text message. If the user does not send any message, the code will display a message saying that no text was received.
 
+
+<br>
+
 ### Receiving an Image from User
 
 In order to receive an image from the user, we can call the `photo()` method as shown below:
@@ -49,6 +59,9 @@ if ($image) {
 
 If the user sends an image, the above code will perform some operation on the image file. If the user does not send any image, the code will display a message saying that no image was received.
 
+<br>
+
+
 ### Receiving an Audio File from User
 
 To receive an audio file from the user, we can call the `audio()` method as shown below:
@@ -64,6 +77,8 @@ if ($audio) {
 ```
 
 If the user sends an audio file, the above code will perform some operation on the audio file. If the user does not send any audio file, the code will display a message saying that no audio was received.
+
+<br>
 
 ### Receiving a Video File from User
 
@@ -98,7 +113,7 @@ To access any of these values, the client can use getter methods. For example, t
 
 
 
-
+<br>
 
 
 ### Receiving a Document from User
@@ -116,6 +131,8 @@ if ($document) {
 ```
 
 If the user sends a document, the above code will perform some operation on the document file. If the user does not send any document, the code will display a message saying that no document was received.
+
+<br>
 
 ### Receiving a Sticker from User
 
