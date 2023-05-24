@@ -11,6 +11,11 @@ $video = bot::message()->video();
 Note that if no video is sent by the user, the `$video` variable will have a value of `false`. Similarly, other methods follow the same pattern.
 
 Here are some examples of how these methods can be used in different scenarios:
+ - Receive :
+   - [Text](#Receiving-a-Text-Message-from-User)
+   - [Photo](#receiving-an-image-from-user)
+   - [Video](#receiving-a-video-file-from-user)
+   - [Audio](#receiving-an-audio-file-from-user)
 
 ### Receiving a Text Message from User
 
