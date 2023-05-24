@@ -76,6 +76,26 @@ if ($video) {
 
 If the user sends a video file, the above code will perform some operation on the video file. If the user does not send any video file, the code will display a message saying that no video was received.
 
+If the user sends a video file, the $video variable will be an object with the properties listed below:
+
+
+- `duration`: The duration of the video in seconds.
+- `width`: The width of the video.
+- `height`: The height of the video.
+- `mime_type`: The MIME type of the video file.
+- `file_id`: The ID of the video file on Telegram servers.
+- `file_unique_id`: The unique ID of the video file on Telegram servers.
+- `file_size`: The size of the video file.
+- `thumbnail`: A secondary object with information about the video thumbnail, including the file ID, unique file ID, dimensions, and file size.
+- `thumb`: Same as `thumbnail`.
+
+To access any of these values, the client can use getter methods. For example, to access the duration of the video, the client can use $video->duration.
+
+
+
+
+
+
 ### Receiving a Document from User
 
 To receive a document from the user, we can call the `document()` method as shown below:
